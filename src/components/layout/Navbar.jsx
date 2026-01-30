@@ -1,5 +1,5 @@
 import { useContext } from "react"
-import { ThemeContext } from "/FULLSTACK/shivatej-portfolio/src/context/ThemeContext"
+import { ThemeContext } from "../../context/ThemeContext"
 import { motion } from "framer-motion"
 
 function Navbar() {
@@ -57,3 +57,4 @@ function Navbar() {
 }
 
 export default Navbar
+
